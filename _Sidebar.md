@@ -1,10 +1,8 @@
-* [Home](https://github.com/brpowell/cs373-idb/wiki/Home)
-  * Games()
-  * Companies
-  * Persons
+* [Introduction](https://github.com/brpowell/cs373-idb/wiki/Home)
+  * Overview
 * [Design](https://github.com/brpowell/cs373-idb/wiki/Design)
   * [Companies](https://github.com/brpowell/cs373-idb/wiki/Companies)
-  * People
+  * [People](https://github.com/brpowell/cs373-idb/wiki/People)
   * Games
 * Making API Requests
 * Tools
