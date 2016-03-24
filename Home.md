@@ -1,1 +1,2 @@
-Welcome to the cs373-idb wiki!
+Welcome to the CS373-IDB Wiki!
+We are GG Mate.
