@@ -1,5 +1,5 @@
 * [Title](https://github.com/brpowell/cs373-idb/wiki/Title)
-* [Introduction](https://github.com/brpowell/cs373-idb/wiki/Home)
+* [Introduction](https://github.com/brpowell/cs373-idb/wiki/Introduction)
   * Overview
 * [Design](https://github.com/brpowell/cs373-idb/wiki/Design)
   * [Companies](https://github.com/brpowell/cs373-idb/wiki/Companies)
