@@ -1,0 +1,3 @@
+Welcome to the CS373-IDB wiki!
+
+People run into the issue of not having a single source that provides cross platform, inter-company, and timeless data about video games. If someone surfs the web and goes to Microsoft's website, they can pull up a list of games of many genres but that list would only be limited to games that belong to Microsoft's consoles like the Xbox or the Xbox 360. To fix this issue, we will create a website that allows for extensive searchability and provides an abundance of information about whatever it is that the user wants. Filters and sorting will give the needed functionality to find wanted information.
