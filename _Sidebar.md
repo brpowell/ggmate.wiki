@@ -5,7 +5,7 @@
   * [Companies](https://github.com/brpowell/cs373-idb/wiki/Companies)
   * [People](https://github.com/brpowell/cs373-idb/wiki/People)
   * Games
-  * RESTful API
+  * [RESTful API](https://github.com/brpowell/cs373-idb/wiki/RESTful-API)
 * Tools
 * Hosting
 * Summary
