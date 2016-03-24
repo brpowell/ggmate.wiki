@@ -7,5 +7,5 @@
   * Games
   * [RESTful API](https://github.com/brpowell/cs373-idb/wiki/RESTful-API)
 * Tools
-* Hosting
+* [Hosting](https://github.com/brpowell/cs373-idb/wiki/Hosting)
 * [Summary](https://github.com/brpowell/cs373-idb/wiki/Summary)
