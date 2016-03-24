@@ -1,6 +1,6 @@
 # Making API Requests
 
-## [Apiary Documentation](http://docs.ggmate.apiary.io/)
+### [Apiary Documentation](http://docs.ggmate.apiary.io/)
 
 The GGmate API permits making GET requests for the three main pillars of the site: companies, people and games. Other CRUD operations such as create, update or deleting are not allowed. The ways of accessing this data is done by either requesting a list of one of the pillars, or the details of a specific one. A useful practice for scraping data would be to first request a list, and then use the ID's from that result to obtain details of an instance of a pillar.
 
