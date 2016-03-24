@@ -8,4 +8,4 @@
   * [RESTful API](https://github.com/brpowell/cs373-idb/wiki/RESTful-API)
 * Tools
 * Hosting
-* Summary
+* [Summary](https://github.com/brpowell/cs373-idb/wiki/Summary)
