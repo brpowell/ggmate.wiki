@@ -160,3 +160,85 @@ which will produce a json result such as the following...
         }
       ]
     }
+
+### Game requests
+
+To get a list of the games, use the following URL in a request
+
+`http://ggmate.me/api/games`
+
+which will produce a json result such as the following...
+
+    [
+      {
+        "id": 1,
+        "name": "Mass Effect"
+      },
+      {
+        "id": 2,
+        "name": "Mass Effect 2"
+      },
+      {
+        "id": 3,
+        "name": "Fallout 4"
+      },
+      {
+        "id": 4,
+        "name": "Super Mario World"
+      }
+    ]
+
+With a game id a request can be made for a specific game. The URL format is
+
+`http://ggmate.me/api/people/{game_id}`
+
+which will produce a json result such as the following...
+
+    {
+      "id": 1,
+      "name": "Mass Effect",
+      "deck": "When humanity is still a newcomer on the futuristic galactic stage, it's up to the charismatic Commander Shepard to investigate the actions of a rogue agent in the first chapter of the Mass Effect trilogy.",
+      "image": "http://ggmate.me/static/games/me1.jpg",
+      "platforms": [
+        "Xbox 360",
+        "PS3",
+        "PC"
+      ],
+      "metacritic": {
+        "Xbox 360": 91,
+        "PS3": 85,
+        "PC": 89
+      },
+      "developers": [
+        {
+          "id": 1,
+          "name": "Bioware"
+        }
+      ],
+      "publishers": [
+        {
+          "id": 340,
+          "name": "Microsoft Studios"
+        },
+        {
+          "id": 6256,
+          "name": "EA Games"
+        }
+      ],
+      "people": [
+        {
+          "id": 1,
+          "name": "Casey Hudson"
+        },
+        {
+          "id": 12808,
+          "name": "Greg Zeschuk"
+        },
+        {
+          "id": 12762,
+          "name": "Ray Muzyka"
+        },
+        { ... },
+        ...
+      ]
+    }
