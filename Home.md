@@ -1,4 +1,5 @@
-# SWE Project 3 Technical Report – GGM8 Website
+# SWE Project 3 Technical Report
+# GGM8 Website
 
 ## Group Name
 * SpicyChickenSandwich
