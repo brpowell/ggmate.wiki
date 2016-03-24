@@ -1,9 +1,9 @@
-# <br/>Games<br/>
+# Games
 Information about games that are commonly looked for include titles, release dates, platforms, developers, publishers, and genres. One use case would be to search for first-person shooters made in the last 2 years, on the Xbox One, and with a rating of 3 stars or higher. These will be filters that allow for extensive searchability. Information and screenshots of the game will also be provided for a gamer to see if he/she is interested in making that purchase. Other use cases include searching for a certain franchise such as the Halo franchise and searching for games by console such as the Wii.
 
-# <br/>Companies<br/>
+# Companies
 Companies on the site are generally separated into two categories: publishers and developer studios. Using the Halo franchise as an example, the publishing company is Microsoft while one of the developer studios is Bungie. If a gamer really enjoys Bungies’s work, he/she can filter games by Bungie and see other great titles that they’ve created such as Destiny. Clicking on a company will give the gamer a company profile that includes name, headquarter address, website, date founded, and games that the company has contributed to.
 
-# <br/>People<br/>
+# People
 When looking for inspiration, we have to look for inspiring people. Shigeru Miyamoto, an integral part of Nintendo’s success, created Nintendo’s world renown characters including Mario, Link, and Donkey Kong. Looking up the works of people who created and/or developed games provides a gamer great background information that gives perspective into the rich history behind some of the most beloved franchises in history. Finding people on the website will give the user names, gender, country of origin, games contributed to, as well as a short bio.
  
