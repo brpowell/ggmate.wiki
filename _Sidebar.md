@@ -1,6 +1,7 @@
 * [Title](https://github.com/brpowell/cs373-idb/wiki/Home)
 * [Introduction](https://github.com/brpowell/cs373-idb/wiki/Introduction)
-  * [Pillars and Use Cases](https://github.com/brpowell/cs373-idb/wiki/Pillars)
+  * [Overview](https://github.com/brpowell/cs373-idb/wiki/Overview)
+  * [Pillars](https://github.com/brpowell/cs373-idb/wiki/Pillars)
 * [Design](https://github.com/brpowell/cs373-idb/wiki/Design)
   * [Companies](https://github.com/brpowell/cs373-idb/wiki/Companies)
   * [People](https://github.com/brpowell/cs373-idb/wiki/People)
