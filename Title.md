@@ -1,9 +1,9 @@
-SWE Project 3 Technical Report – GGM8 Website
+# SWE Project 3 Technical Report – GGM8 Website
 
-Group Name
+## Group Name
 * SpicyChickenSandwich
 
-Members
+## Members
 * Andrew Capindo
 * Uyviet Nguyen
 * Bryan Powell
