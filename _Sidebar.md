@@ -1,4 +1,4 @@
-* Title
+* [Title](https://github.com/brpowell/cs373-idb/wiki/Title)
 * [Introduction](https://github.com/brpowell/cs373-idb/wiki/Home)
   * Overview
 * [Design](https://github.com/brpowell/cs373-idb/wiki/Design)
