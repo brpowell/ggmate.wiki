@@ -1,10 +1,11 @@
+* Title
 * [Introduction](https://github.com/brpowell/cs373-idb/wiki/Home)
   * Overview
 * [Design](https://github.com/brpowell/cs373-idb/wiki/Design)
   * [Companies](https://github.com/brpowell/cs373-idb/wiki/Companies)
   * [People](https://github.com/brpowell/cs373-idb/wiki/People)
   * Games
-* Making API Requests
+  * RESTful API
 * Tools
 * Hosting
 * Summary
