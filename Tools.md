@@ -1,0 +1,3 @@
+The front-end technologies we will be using include CSS, Bootstrap, Javascript, and AngularJS. Cascading style sheets are used to cleanly handle formatting, placement, and fonts. Bootstrap is a front end framework used to make pages dynamic and responsive. It makes organization easier. Javascript is a front end language used to do logic in the front end such as handle user inputs. 
+
+The scraping tool we will use is a native one.
