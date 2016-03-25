@@ -12,3 +12,4 @@ Games can be viewed in detail that are associated with the companies and people 
 
 ### Relationships
 * **platforms**: A collection of platforms the game appears on
+* **ratings**: A collection of metacritic ratings for the game
