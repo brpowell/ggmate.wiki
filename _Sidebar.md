@@ -6,6 +6,7 @@
   * [Companies](https://github.com/brpowell/cs373-idb/wiki/Companies)
   * [People](https://github.com/brpowell/cs373-idb/wiki/People)
   * [Games](https://github.com/brpowell/cs373-idb/wiki/Games)
+  * [Helper Models](https://github.com/brpowell/cs373-idb/wiki/Helper-Models)
   * [RESTful API](https://github.com/brpowell/cs373-idb/wiki/RESTful-API)
 * [Tools](https://github.com/brpowell/cs373-idb/wiki/Tools)
 * [Hosting](https://github.com/brpowell/cs373-idb/wiki/Hosting)
