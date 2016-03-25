@@ -8,7 +8,7 @@ A company consists of a set of games it is responsible for, the people who have 
 * **image**: URL pointing to an image (such as a logo)
 * **city**: City of residence
 * **country**: Country of residence
-* **brief**: Short description
+* **deck**: Short description
 * **date_founded**: A datetime representation of when the company was founded
 
 ### Relationships
