@@ -10,8 +10,8 @@ A person is someone in the industry who has worked for some number of companies 
 * **country**: Country of residence
 * **birth_date**: Date of birth
 * **death_date**: Date of death
-* **brief**: Short description
-* **first_game_id**: ID of the first game credited to the person
+* **deck**: Short description
+* **first_credited_game**: ID of the first game credited to the person
 
 ### Relationships
 * **people**: People the person has worked with
