@@ -1,3 +1,26 @@
+# Rating
+A rating consists of a platform, game and the score associated with them.
+
+### Attributes
+
+* **id**: Unique identifier
+* **game_id**: ID of a game
+* **platform_id**: ID of the platform of the game
+* **metacritic**: Metacritic rating of the game/platform combination
+
+# Platform
+A platform is the system/console a game appears on
+
+### Attributes
+
+* **id**: Unique identifier
+* **name**: Name of the platform
+* **short**: A short name or acronym for representing the platform
+
+### Relationships
+* **ratings**: Ratings associated with the platform
+
+
 The standard Lorem Ipsum passage, used since the 1500s
 
 "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
