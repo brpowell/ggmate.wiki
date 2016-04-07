@@ -8,14 +8,15 @@ A rating consists of a platform, game and the score associated with them.
 * **platform_id**: ID of the platform of the game
 * **metacritic**: Metacritic rating of the game/platform combination
 
-# Platform
-A platform is the system/console a game appears on
+## Platforms
+Platforms are "helper models" in the scheme. The reason for creating this model is to provide a way to abbreviate the name of a platform, have its full name, and view ratings for a specific platform. Also since a game can be released for multiple platforms, we can assign a platform to many games, and many platforms to one game instead of creating multiple Game objects for each platforms.
 
 ### Attributes
 
-* **id**: Unique identifier
-* **name**: Name of the platform
-* **short**: A short name or acronym for representing the platform
+* **id**: The unique identifier
+* **name**: Name of the company
+* **short**: URL pointing to an image (such as a logo)
 
 ### Relationships
-* **ratings**: Ratings associated with the platform
+* **games** (backref): A collection of games the platform appears on
+* **ratings**: A collection of metacritic ratings for the platform
