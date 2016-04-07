@@ -1,4 +1,4 @@
-# Games
+# Overview of a Game
 Games can be viewed in detail that are associated with the companies and people that created them. The model consists of attributes to describe a few properties of a game, in addition to the metacritic ratings corresponding to each platform release.
 
 ### Attributes
