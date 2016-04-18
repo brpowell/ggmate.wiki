@@ -1,4 +1,4 @@
-# Overview of People
+# Overview of a Person
 
 A person is someone in the industry who has worked for some number of companies and any number of games. Details of a person include some of their personal information, as well as the games and companies they are associated with.
 
