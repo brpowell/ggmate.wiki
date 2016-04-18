@@ -4,31 +4,42 @@
 
 The GGmate API permits making GET requests for the three main pillars of the site: companies, people and games. Other CRUD operations such as create, update or deleting are not allowed. The ways of accessing this data is done by either requesting a list of one of the pillars, or the details of a specific one. A useful practice for scraping data would be to first request a list, and then use the ID's from that result to obtain details of an instance of a pillar.
 
-### Company requests
+### Note about requesting a list
 
-To get a list of the companies, use the following URL in a request
+Because the site contains large amount of data, a list request will not return all of the available entries for a pillar. The results are returned in pages of 20 entries each. If no page number is given in the request the first page of results is returned.
 
-`http://ggmate.me/api/companies`
+## Company requests
+
+To get a list of the companies, use one of the follow urls for a request
+
+`http://ggmate.me/api/companies` **(first page)**
+
+`http://ggmate.me/api/companies/<page_number>`
 
 which will produce a json result such as the following...
 
-    [
-      {
-        "id": 1,
-        "name": "Bioware"
-      },
-      {
-        "id": 2,
-        "name": "Bungie"
-      },
-      {
-        "id": 3,
-        "name": "Bethesda Softworks"
-      },
-      { ... },
-      { ... },
-      ...
-    ]
+    {
+        "companies": [
+            {
+                "city": "Redwood City",
+                "country": "USA",
+                "date_founded": "Fri, 28 May 1982 00:00:00 GMT",
+                "deck": "EA is one of the largest publisher/developers in the video game industry.",
+                "id": 1,
+                "image": "http://static.giantbomb.com/uploads/scale_medium/0/4/9801-ea.jpg",
+                "name": "Electronic Arts"
+            },
+            {
+                "city": "Kita-ku Osaka-shi, Osaka",
+                "country": "Japan",
+                "date_founded": "Mon, 03 Apr 1995 00:00:00 GMT",
+                "deck": "Konami Computer Entertainment Osaka (KCEO) was founded April 3, 1995 as a subsidiary of Konami Corporation.  On March 1, 2003, KCEO's 139 employees were absorbed into a new branch, Konami Studios.  This new branch was later absorbed into the parent company in April 2005.",
+                "id": 2,
+                "image": "http://static.giantbomb.com/uploads/scale_medium/0/1992/1302163-kceo.jpeg",
+                "name": "Konami Computer Entertainment Osaka Co., Ltd."
+            }
+        ]
+    }
 
 With a company id a request can be made for a specific company. The URL format is
 
@@ -37,86 +48,72 @@ With a company id a request can be made for a specific company. The URL format i
 which will produce a json result such as the following...
 
     {
-      "id": 1,
-      "name": "Bioware",
-      "deck": "BioWare is a game company that is currently owned by Electronic Arts (EA). It specializes in making role playing games that usually involve deep and engaging stories.",
-      "date_founded": "1995-02-01 00:00:00",
-      "city": "Edmonton",
-      "country": "Canada",
-      "average_metacritic": 92,
-      "website": "http://www.bioware.com",
-      "banner": "http://ggmate.me/static/company_banners/bioware.png",
-      "games_developed": [
-        {
-          "id": 23,
-          "name": "Baldur's Gate",
-          "platforms": [
-            "PC",
-            "MAC"
-          ],
-          "metacritic": {
-            "PC": 91
-          }
-        },
-        {
-          "id": 24,
-          "name": "Star Wars: Knights of the Old Republic",
-          "platforms": [
-            "Xbox",
-            "PC",
-            "iOS"
-          ],
-          "metacritic": {
-            "PC": 93,
-            "Xbox": 94,
-            "iOS": 88
-          }
-        },
-        { ... },
-        { ... },
-        ...
-      ],
-      "games_published": [
-        {
-          "id": 25,
-          "name": "Dragon Age Legends",
-          "platforms": [
-            "PC"
-          ],
-          "metacritic": {
-            "PC": "None"
-          }
-        }
-      ]
+       "id": 1,
+       "name": "Bioware",
+       "deck": "BioWare is a game company that is currently owned by Electronic Arts (EA). It specializes in making role playing games that usually involve deep and engaging stories.",
+       "date_founded": "1995-02-01 00:00:00",
+       "city": "Edmonton",
+       "country": "Canada",
+       "website": "http://www.bioware.com",
+       "image": "http://ggmate.me/static/company_banners/bioware.png",
+       "games_developed": [
+           {
+               "id": 23,
+               "name": "Baldur's Gate"
+           },
+           {
+               "id": 24,
+               "name": "Star Wars: Knights of the Old Republic"
+           },
+           {
+               "id": 25,
+               "name": "Mass Effect 2"
+           }
+       ],
+       "games_published": [
+           {
+               "id": 25,
+               "name": "Dragon Age Legends"
+           }
+       ]
     }
 
-### People requests
+## People requests
 
-To get a list of the people, use the following URL in a request
+To get a list of the people, use one of the follow urls for a request
 
-`http://ggmate.me/api/people`
+`http://ggmate.me/api/people` **(first page)**
+
+`http://ggmate.me/api/people/{page_number}`
 
 which will produce a json result such as the following...
     
-    [
-        {
-            "id": 1,
-            "name": "Casey Hudson"
-        },
-        {
-            "id": 2,
-            "name": "Hideo Kojima"
-        },
-        {
-            "id": 3,
-            "name": "Shigeru Miyamoto"
-        },
-        {
-            "id": 4,
-            "name": "Johnathan Blow"
-        }
-    ]
-### People requests
+    {
+        "people": [
+            {
+                "birth_date": "Mon, 01 Jan 1900 00:00:00 GMT", 
+                "country": "U.S.A.", 
+                "death_date": "Mon, 01 Jan 1900 00:00:00 GMT", 
+                "deck": "A prolific American voice actress who has voiced many characters in several anime series and video games. She has also worked as an ADR Director and Line Producer.", 
+                "games_created": 135, 
+                "hometown": "Mississippi", 
+                "id": 45059, 
+                "image": null, 
+                "name": "Laura Bailey"
+            }, 
+            {
+                "birth_date": "Mon, 01 Jan 1900 00:00:00 GMT", 
+                "country": "", 
+                "death_date": "Mon, 01 Jan 1900 00:00:00 GMT", 
+                "deck": "Arjuna Ravikumar is a video game developer at Electronic Arts.", 
+                "games_created": 15, 
+                "hometown": "", 
+                "id": 101112, 
+                "image": null, 
+                "name": "Arjuna Ravikumar"
+            }
+        ]
+    }
 
 With a person id a request can be made for a specific person. The URL format is
 
@@ -125,68 +122,106 @@ With a person id a request can be made for a specific person. The URL format is
 which will produce a json result such as the following...
 
     {
-      "id": 1,
-      "name": "Casey Hudson",
-      "country": "Canada",
-      "hometown": "Edmonton",
-      "deck": "A former creative lead at Bioware, where he was the project director on the Mass Effect series. In August 2014 he announced his departure from the company.",
-      "birth_date": null,
-      "death_date": null,
-      "first_credited_game": {
-        "id": 1531,
-        "name": "MDK 2"
-      },
-      "games": [
+        "birth_date": "Mon, 01 Jan 1900 00:00:00 GMT",
+        "country": "", 
+        "death_date": "Mon, 01 Jan 1900 00:00:00 GMT",
+        "deck": "Worked on Gun: Showdown",
+        "games": [
         {
-          "id": 10637,
-          "name": "Baldur's Gate II: Shadows of Amn"
-        },
+          "id": 2227, 
+          "name": "Gun: Showdown"
+        }, 
         {
-          "id": 18741,
-          "name": "Star Wars: Knights of the Old Republic"
-        },
-        {
-          "id": 21590,
-          "name": "Mass Effect 2"
-        },
-        { ... },
-        { ... },
-        ...
-      ],
-      "people": [
-        {
-          "id": 89829,
-          "name": "Larry Hryb"
+          "id": 2502, 
+          "name": "Call of Duty 3"
         }
-      ]
+        ], 
+        "games_created": 2, 
+        "hometown": "", 
+        "id": 45, 
+        "image": null, 
+        "name": "Jonathan Menzies"
     }
 
-### Game requests
+## Game requests
 
-To get a list of the games, use the following URL in a request
+To get a list of the games, use one of the follow urls for a request
 
-`http://ggmate.me/api/games`
+`http://ggmate.me/api/games` **(first page)**
+
+`http://ggmate.me/api/games/{page_id}`
 
 which will produce a json result such as the following...
 
-    [
-      {
-        "id": 1,
-        "name": "Mass Effect"
-      },
-      {
-        "id": 2,
-        "name": "Mass Effect 2"
-      },
-      {
-        "id": 3,
-        "name": "Fallout 4"
-      },
-      {
-        "id": 4,
-        "name": "Super Mario World"
-      }
-    ]
+    {
+        "games": [
+            {
+                "deck": "Monopoly Millionaire is an iOS game based on the Monopoly Millionaire board game.", 
+                "developers": [
+                    {
+                        "id": 1, 
+                        "name": "Electronic Arts"
+                    }
+                ], 
+                "id": 1, 
+                "image": "http://static.giantbomb.com/uploads/scale_medium/10/103881/2345937-monopoly_millionaire.jpg", 
+                "name": "Monopoly Millionaire", 
+                "platforms": [
+                    {
+                        "id": 83, 
+                        "name": "iPhone", 
+                        "short": "IPHN"
+                    }, 
+                    {
+                        "id": 107, 
+                        "name": "iPad", 
+                        "short": "IPAD"
+                    }, 
+                    {
+                        "id": 109, 
+                        "name": "Android", 
+                        "short": "ANDR"
+                    }
+                ], 
+                "publishers": [
+                    {
+                    "id": 1, 
+                    "name": "Electronic Arts"
+                    }
+                ]
+            }, 
+            {
+            "deck": "The Sims' modern setting is put aside for a medieval one for this standalone title in the popular life simulator franchise.", 
+            "developers": [
+                {
+                    "id": 1, 
+                    "name": "Electronic Arts"
+                }
+            ], 
+            "id": 2, 
+            "image": "http://static.giantbomb.com/uploads/scale_medium/3/30036/1777126-box_165433_hd.jpg", 
+            "name": "The Sims Medieval", 
+            "platforms": [
+                {
+                    "id": 15, 
+                    "name": "Mac", 
+                    "short": "MAC"
+                }, 
+                {
+                    "id": 81, 
+                    "name": "PC", 
+                    "short": "PC"
+                }
+            ], 
+            "publishers": [
+                {
+                    "id": 403, 
+                    "name": "EA Games"
+                }
+            ]
+            }
+        ]
+    }
 
 With a game id a request can be made for a specific game. The URL format is
 
@@ -195,50 +230,27 @@ With a game id a request can be made for a specific game. The URL format is
 which will produce a json result such as the following...
 
     {
-      "id": 1,
-      "name": "Mass Effect",
-      "deck": "When humanity is still a newcomer on the futuristic galactic stage, it's up to the charismatic Commander Shepard to investigate the actions of a rogue agent in the first chapter of the Mass Effect trilogy.",
-      "image": "http://ggmate.me/static/games/me1.jpg",
-      "platforms": [
-        "Xbox 360",
-        "PS3",
-        "PC"
-      ],
-      "metacritic": {
-        "Xbox 360": 91,
-        "PS3": 85,
-        "PC": 89
-      },
-      "developers": [
-        {
-          "id": 1,
-          "name": "Bioware"
-        }
-      ],
-      "publishers": [
-        {
-          "id": 340,
-          "name": "Microsoft Studios"
-        },
-        {
-          "id": 6256,
-          "name": "EA Games"
-        }
-      ],
-      "people": [
-        {
-          "id": 1,
-          "name": "Casey Hudson"
-        },
-        {
-          "id": 12808,
-          "name": "Greg Zeschuk"
-        },
-        {
-          "id": 12762,
-          "name": "Ray Muzyka"
-        },
-        { ... },
-        ...
-      ]
+        "deck": "Skitch, bone out, and thrash your way to the top in this extreme combat sports racing game from Electronic Arts.", 
+        "developers": [
+            {
+                "id": 1, 
+                "name": "Electronic Arts"
+            }
+        ], 
+        "id": 76, 
+        "image": "http://static.giantbomb.com/uploads/scale_medium/9/93770/2374500-genesis_skitchin.jpg", 
+        "name": "Skitchin'", 
+        "platforms": [
+            {
+                "id": 5, 
+                "name": "Genesis", 
+                "short": "GEN"
+            }
+        ], 
+        "publishers": [
+            {
+            "id": 1, 
+            "name": "Electronic Arts"
+            }
+        ]
     }
