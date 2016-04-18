@@ -8,6 +8,7 @@
   * [Games](https://github.com/brpowell/cs373-idb/wiki/Games)
   * [Platforms](https://github.com/brpowell/cs373-idb/wiki/Platforms)
   * [RESTful API](https://github.com/brpowell/cs373-idb/wiki/RESTful-API)
+  * [Search Function](https://github.com/brpowell/cs373-idb/wiki/Search-Function)
 * [Tools](https://github.com/brpowell/cs373-idb/wiki/Tools)
   * [Obtaining Data](https://github.com/brpowell/cs373-idb/wiki/Obtaining-the-data)
 * [Hosting](https://github.com/brpowell/cs373-idb/wiki/Hosting)
