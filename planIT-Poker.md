@@ -33,14 +33,28 @@ The agreed upon estimate for the search feature was 100. This is due to that Gia
 
 9.) Implementing pagination for the table pages for people, games, and companies.
 
+The agreed upon estimate for the search feature was 8.
+
 10.) Add the "I'm Feeling Lucky" button to our slashpage, where clicking takes you to a random page from our data, much like the Google version.
+
+The agreed upon estimate for the search feature was that it was very easy to implement.
 
 11.) Create Tests for our data models.
 
+The agreed upon estimate for the search feature was 20.
+
 12.) Exercise the other group's api in a nice way.
+
+The agreed upon estimate for the search feature was 2.
 
 13.) Push our application to Rackspace, this will include the Docker and the VM.
 
+The agreed upon estimate for the search feature was 100. It was agreed upon that it was 100 as it took quite a long time for our group to figure out Carina/Docker, we eventually will be switching to their VM service instead.
+
 14.) Create the documentation for our API using APIary, needs to be robust and understandable.
 
+The agreed upon estimate for the search feature was 5.
+
 15.) Create the about page, which includes the small biographies of the team members and our project stats like commit and issue counts.
+
+The agreed upon estimate for the search feature was 5.
