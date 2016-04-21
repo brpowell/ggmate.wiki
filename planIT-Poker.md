@@ -1,4 +1,4 @@
-Questions Asked:
+Questions Asked:  
 1) Implementing the search feature for the website, returning a JSON file for a search term, that would return the and between words and the or between search terms.
 
 2) How long does will it take to create or write up a robust technical report containing all the required pages?
