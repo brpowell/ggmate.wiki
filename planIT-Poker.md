@@ -1,21 +1,35 @@
 Questions Asked:  
 1) Implementing the search feature for the website, returning a JSON file for a search term, that would return the and between words and the or between search terms.  
 
-   The agreed upon estimate for the search feature was 3. 
+   The agreed upon estimate for the search feature was 3.
 
 2) How long does will it take to create or write up a robust technical report containing all the required pages?
 
+The agreed upon estimate for the search feature was 5.
+
 3) Creating the individual HTML pages for the data for person, company, and game. This is where the data for each pillar is displayed and its data is displayed to the user. This includes the backend functionality as well.
+
+The agreed upon estimate for the search feature was 40.
 
 4.) Creating the tables for people, companies, and games. This will be the tables displaying the attributes for people, game, and company and the corresponding links to those individual pages.
 
+The agreed upon estimate for the search feature was 8.
+
 5.) Creating the splash page with some nice feature, such as a carousel or search bar.
+
+The agreed upon estimate for the search feature was 13.
 
 6.) Designing the models for the data, includes the UML.
 
+The agreed upon estimate for the search feature was 3.
+
 7.) Scraping data from our database api, Giantbomb. This includes deciding what data to use.
 
+The agreed upon estimate for the search feature was 13.
+
 8.) Parsing data into our own database.
+
+The agreed upon estimate for the search feature was 100. This is due to that GiantBomb had a cap on how many requests we could make per minute and how many times we rebuilt our database.
 
 9.) Implementing pagination for the table pages for people, games, and companies.
 
