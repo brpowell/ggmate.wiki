@@ -12,3 +12,4 @@
 * [Tools](https://github.com/brpowell/cs373-idb/wiki/Tools)
   * [Obtaining Data](https://github.com/brpowell/cs373-idb/wiki/Obtaining-the-data)
 * [Hosting](https://github.com/brpowell/cs373-idb/wiki/Hosting)
+* [planIT Poker] (https://github.com/brpowell/cs373-idb/wiki/planIT-Poker)
